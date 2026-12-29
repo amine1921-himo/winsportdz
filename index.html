@@ -618,53 +618,27 @@
 
     </header>
 
-    <!-- VISITOR STATISTICS -->window.goatcounter.visit_count({
-    append: "#total-visits",
-    path: "TOTAL",
-    no_branding: true,
-    style: `
-        div {
-            border: none;
-            background: transparent;
-            width: auto;
-            height: auto;
-            padding: 0;
-        }
-        #gcvc-for {
-            display: none;
-        }
-        #gcvc-views {
-            color: #0284c7;
-            font-size: 32px;
-            font-weight: bold;
-        }
-    `
-});
+    <!-- VISITOR STATISTICS -->
 
-window.goatcounter.visit_count({
-    append: "#today-visits",
-    path: "TOTAL",
-    start: today,
-    end: today,
-    no_branding: true,
-    style: `
-        div {
-            border: none;
-            background: transparent;
-            width: auto;
-            height: auto;
-            padding: 0;
-        }
-        #gcvc-for {
-            display: none;
-        }
-        #gcvc-views {
-            color: #0284c7;
-            font-size: 32px;
-            font-weight: bold;
-        }
-    `
-});
+    <section class="visitor-stats">
+
+        <h2>Statistiques WIN Sport</h2>
+
+        <div class="stats-container">
+
+            <div class="stat-card">
+
+                <span>📅 Visites aujourd'hui</span>
+
+                <strong id="today-visits">Chargement...</strong>
+
+            </div>
+
+            <div class="stat-card">
+
+                <span>👁 Total des visites</span>
+
+                <strong id="total-visits">Chargement...</strong>
 
             </div>
 
