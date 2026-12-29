@@ -1,7 +1,11 @@
 <!DOCTYPE html>
+
 <html lang="fr">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>WIN SPORT - Équipements et articles sportifs en Algérie</title>
@@ -11,346 +15,665 @@
     <meta name="robots" content="index, follow">
 
     <style>
+
         * {
+
             margin: 0;
+
             padding: 0;
+
             box-sizing: border-box;
+
             font-family: Arial, sans-serif;
+
         }
 
         body {
+
             background: #ffffff;
+
             color: #1e293b;
+
         }
 
         /* HEADER */
+
         header {
+
             background: #38bdf8;
+
             padding: 16px 7%;
+
             display: flex;
+
             justify-content: space-between;
+
             align-items: center;
+
             box-shadow: 0 3px 15px rgba(0, 0, 0, 0.10);
+
         }
-<body>
 
-<header>
-
-  <!-- Header تاع الموقع -->
-
-</header>
-
-<!-- إحصائيات WIN Sport هنا -->
-
-<section class="visitor-stats">
-
-  <h2>إحصائيات WIN Sport</h2>
-
-  <div class="stats-container">
-
-    <div class="stat-card">
-
-      <span>Visites aujourd'hui</span>
-
-      <strong id="today-visits">Chargement...</strong>
-
-    </div>
-
-    <div class="stat-card">
-
-      <span>Total des visites</span>
-
-      <strong id="total-visits">Chargement...</strong>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- بقية الموقع -->
-
-</body>
         .logo {
+
             color: #ffffff;
+
             font-size: 30px;
+
             font-weight: 900;
+
             letter-spacing: 2px;
+
         }
 
         nav {
+
             display: flex;
+
             align-items: center;
+
             gap: 25px;
+
         }
 
         nav a {
+
             color: #ffffff;
+
             text-decoration: none;
+
             font-weight: bold;
+
             transition: 0.3s;
+
         }
 
         nav a:hover {
+
             color: #075985;
+
         }
 
-        /* CONTACT */
         .contact-link {
+
             padding: 7px 14px;
+
             border: 1px solid rgba(255,255,255,0.8);
+
             border-radius: 6px;
+
             font-size: 14px;
+
+        }
+
+        /* VISITOR STATISTICS */
+
+        .visitor-stats {
+
+            padding: 22px 7%;
+
+            background: #f0f9ff;
+
+            text-align: center;
+
+            border-bottom: 1px solid #e0f2fe;
+
+        }
+
+        .visitor-stats h2 {
+
+            color: #0284c7;
+
+            font-size: 24px;
+
+            margin-bottom: 18px;
+
+        }
+
+        .stats-container {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 15px;
+
+            max-width: 650px;
+
+            margin: auto;
+
+        }
+
+        .stat-card {
+
+            background: #ffffff;
+
+            border: 1px solid #bae6fd;
+
+            border-radius: 14px;
+
+            padding: 20px 12px;
+
+            flex: 1;
+
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+
+        }
+
+        .stat-card span {
+
+            display: block;
+
+            color: #475569;
+
+            font-size: 14px;
+
+            margin-bottom: 10px;
+
+        }
+
+        .stat-card strong {
+
+            display: block;
+
+            color: #0284c7;
+
+            font-size: 28px;
+
+            font-weight: 900;
+
+        }
+
+        .stats-footer {
+
+            color: #64748b;
+
+            font-size: 12px;
+
+            margin-top: 15px;
+
         }
 
         /* SEARCH */
+
         .search-box {
+
             text-align: center;
+
             padding: 25px 20px;
+
             background: #ffffff;
+
         }
 
         .search-box input {
+
             width: 90%;
+
             max-width: 520px;
+
             padding: 13px 18px;
+
             border: 2px solid #bae6fd;
+
             border-radius: 25px;
+
             outline: none;
+
             font-size: 16px;
+
         }
 
         .search-box input:focus {
+
             border-color: #38bdf8;
+
         }
 
         /* SEARCH RESULTS */
+
         .search-results {
+
             width: 90%;
+
             max-width: 520px;
+
             margin: 0 auto;
+
             display: none;
+
             background: #ffffff;
+
             border: 1px solid #e0f2fe;
+
             border-radius: 12px;
+
             box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+
             overflow: hidden;
+
             text-align: left;
+
         }
 
         .search-result {
+
             display: block;
+
             padding: 14px 18px;
+
             color: #1e293b;
+
             text-decoration: none;
+
             border-bottom: 1px solid #e0f2fe;
+
         }
 
         .search-result:last-child {
+
             border-bottom: none;
+
         }
 
         .search-result:hover {
+
             background: #e0f7ff;
+
         }
 
         .result-name {
+
             color: #0284c7;
+
             font-weight: bold;
+
         }
 
         .result-category {
+
             font-size: 13px;
+
             color: #64748b;
+
             margin-top: 4px;
+
         }
 
         /* HERO */
+
         .hero {
+
             min-height: 430px;
+
             display: flex;
+
             align-items: center;
+
             justify-content: center;
+
             text-align: center;
+
             padding: 40px 20px;
 
             background:
+
                 linear-gradient(
+
                     rgba(0, 0, 0, 0.42),
+
                     rgba(0, 0, 0, 0.42)
+
                 ),
+
                 url("hero.jpg");
 
             background-size: cover;
+
             background-position: center;
+
         }
 
         .hero h1 {
+
             color: #ffffff;
+
             font-size: 58px;
+
             font-weight: 900;
+
             margin-bottom: 15px;
+
             letter-spacing: 3px;
+
         }
 
         .hero p {
+
             color: #ffffff;
+
             font-size: 20px;
+
             margin-bottom: 30px;
+
         }
 
         .hero-button {
+
             display: inline-block;
+
             background: #38bdf8;
+
             color: #ffffff;
+
             text-decoration: none;
+
             padding: 14px 32px;
+
             border-radius: 8px;
+
             font-weight: bold;
+
             transition: 0.3s;
+
         }
 
         .hero-button:hover {
+
             background: #0284c7;
+
             transform: translateY(-3px);
+
         }
 
         /* SPORTS */
+
         .sports {
+
             padding: 70px 7%;
+
         }
 
         .sports-title {
+
             text-align: center;
+
             margin-bottom: 45px;
+
         }
 
         .sports-title h2 {
+
             font-size: 36px;
+
             color: #0284c7;
+
             margin-bottom: 10px;
+
         }
 
         .sports-title p {
+
             color: #64748b;
+
         }
 
         .sports-grid {
+
             display: grid;
+
             grid-template-columns: repeat(3, 1fr);
+
             gap: 25px;
+
         }
 
         .sport-card {
+
             background: #ffffff;
+
             border: 2px solid #e0f2fe;
+
             border-radius: 16px;
+
             padding: 35px 25px;
+
             text-align: center;
+
             box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+
             transition: 0.3s;
+
             text-decoration: none;
+
             color: inherit;
+
             display: block;
+
         }
 
         .sport-card:hover {
+
             transform: translateY(-8px);
+
             border-color: #38bdf8;
+
             box-shadow: 0 10px 25px rgba(56, 189, 248, 0.20);
+
         }
 
         .sport-icon {
+
             font-size: 55px;
+
             margin-bottom: 18px;
+
         }
 
         .sport-card h3 {
+
             color: #0284c7;
+
             font-size: 22px;
+
             margin-bottom: 10px;
+
         }
 
         /* FOOTER */
+
         footer {
+
             background: #38bdf8;
+
             color: #ffffff;
+
             text-align: center;
+
             padding: 25px;
+
             margin-top: 30px;
+
         }
 
         /* MOBILE */
+
         @media (max-width: 800px) {
 
             header {
+
                 flex-direction: column;
+
                 gap: 15px;
+
             }
 
             nav {
+
                 flex-wrap: wrap;
+
                 justify-content: center;
+
                 gap: 15px;
+
             }
 
             .logo {
+
                 font-size: 27px;
+
             }
 
             .hero {
+
                 min-height: 380px;
+
             }
 
             .hero h1 {
+
                 font-size: 42px;
+
             }
 
             .hero p {
+
                 font-size: 18px;
+
             }
 
             .sports-grid {
+
                 grid-template-columns: 1fr;
+
             }
+
         }
+
+        @media (max-width: 500px) {
+
+            .visitor-stats {
+
+                padding: 20px 12px;
+
+            }
+
+            .visitor-stats h2 {
+
+                font-size: 21px;
+
+            }
+
+            .stats-container {
+
+                gap: 10px;
+
+            }
+
+            .stat-card {
+
+                padding: 17px 7px;
+
+            }
+
+            .stat-card span {
+
+                font-size: 12px;
+
+            }
+
+            .stat-card strong {
+
+                font-size: 23px;
+
+            }
+
+        }
+
     </style>
+
 </head>
 
 <body>
 
     <!-- HEADER -->
+
     <header>
 
         <div class="logo">
+
             WIN SPORT
+
         </div>
 
         <nav>
+
             <a href="index.html">Accueil</a>
+
             <a href="#sports">Sports</a>
+
             <a href="contact.html" class="contact-link">📞 Contact</a>
+
         </nav>
 
     </header>
 
+    <!-- VISITOR STATISTICS -->
+
+    <section class="visitor-stats">
+
+        <h2>Statistiques WIN Sport</h2>
+
+        <div class="stats-container">
+
+            <div class="stat-card">
+
+                <span>📅 Visites aujourd'hui</span>
+
+                <strong id="today-visits">Chargement...</strong>
+
+            </div>
+
+            <div class="stat-card">
+
+                <span>👁 Total des visites</span>
+
+                <strong id="total-visits">Chargement...</strong>
+
+            </div>
+
+        </div>
+
+        <p class="stats-footer">
+
+            Merci de visiter WIN Sport 💙
+
+        </p>
+
+    </section>
 
     <!-- SEARCH -->
+
     <section class="search-box">
 
         <input
+
             type="text"
+
             id="searchInput"
+
             placeholder="🔎 Rechercher un article..."
+
             autocomplete="off"
+
         >
 
         <div class="search-results" id="searchResults"></div>
 
     </section>
 
-
     <!-- HERO -->
+
     <section class="hero">
 
         <div>
@@ -358,19 +681,23 @@
             <h1>WIN SPORT</h1>
 
             <p>
+
                 Tout pour les passionnés du sport.
+
             </p>
 
             <a href="#sports" class="hero-button">
+
                 Découvrir nos sports
+
             </a>
 
         </div>
 
     </section>
 
-
     <!-- SPORTS -->
+
     <section class="sports" id="sports">
 
         <div class="sports-title">
@@ -378,64 +705,83 @@
             <h2>Nos catégories</h2>
 
             <p>
+
                 Découvrez nos équipements et articles sportifs.
+
             </p>
 
         </div>
 
-
         <div class="sports-grid">
 
             <!-- FOOTBALL -->
+
             <a href="football.html" class="sport-card">
+
                 <div class="sport-icon">⚽</div>
 
                 <h3>Football</h3>
 
                 <p>
+
                     Équipements, tenues et accessoires
+
                     pour les passionnés du football.
+
                 </p>
+
             </a>
 
-
             <!-- NATATION -->
+
             <a href="natation.html" class="sport-card">
+
                 <div class="sport-icon">🏊</div>
 
                 <h3>Natation</h3>
 
                 <p>
+
                     Équipements et accessoires dédiés à la natation.
+
                 </p>
+
             </a>
 
-
             <!-- SPORT COMBAT -->
+
             <a href="sport-combat.html" class="sport-card">
+
                 <div class="sport-icon">🥊</div>
 
                 <h3>Sport Combat</h3>
 
                 <p>
+
                     Gants, bandages, protège-tibias et équipements de combat.
+
                 </p>
+
             </a>
 
-
             <!-- FITNESS -->
+
             <a href="fitness.html" class="sport-card">
+
                 <div class="sport-icon">🏋️</div>
 
                 <h3>Fitness</h3>
 
                 <p>
+
                     Équipements et accessoires pour le fitness et la musculation.
+
                 </p>
+
             </a>
 
-
             <!-- DIVERS -->
+
             <a href="materiel-sportif-divers.html" class="sport-card">
 
                 <div class="sport-icon">🛍️</div>
@@ -443,8 +789,11 @@
                 <h3>Matériel sportif divers</h3>
 
                 <p>
+
                     Une sélection d'articles et
+
                     d'accessoires pour différents sports.
+
                 </p>
 
             </a>
@@ -453,265 +802,437 @@
 
     </section>
 
-
     <!-- FOOTER -->
+
     <footer>
 
         <p>
+
             © 2026 WIN SPORT — Tous droits réservés.
+
         </p>
 
     </footer>
 
-
     <!-- SEARCH SCRIPT -->
+
     <script>
 
         const searchInput = document.getElementById("searchInput");
+
         const searchResults = document.getElementById("searchResults");
 
         const products = [
 
             {
+
                 name: "Hand Grip 40KG",
+
                 category: "Fitness",
+
                 page: "fitness.html",
+
                 keywords: "hand grip 40kg grip fitness"
+
             },
 
             {
+
                 name: "Cienture Musculation",
+
                 category: "Fitness",
+
                 page: "fitness.html",
+
                 keywords: "cienture musculation fitness"
+
             },
 
             {
+
                 name: "Elastique 5P",
+
                 category: "Fitness",
+
                 page: "fitness.html",
+
                 keywords: "Elastique 5P fitness"
+
             },
 
             {
+
                 name: "Elastique Squat",
+
                 category: "Fitness",
+
                 page: "fitness.html",
+
                 keywords: "Elastique Squat"
+
             },
 
             {
+
                 name: "Shaker",
+
                 category: "Fitness",
+
                 page: "fitness.html",
+
                 keywords: "Shaker"
+
             },
 
             {
+
                 name: "Bonnet de Natation PM",
+
                 category: "natation",
+
                 page: "bonnet.html",
+
                 keywords: "Bonnet de Natation PM"
+
             },
 
             {
+
                 name: "Hand Grip simple",
+
                 category: "Fitness",
+
                 page: "fitness.html",
+
                 keywords: "hand grip simple grip fitness"
+
             },
 
             {
+
                 name: "Ceinture de Natation GM",
+
                 category: "natation",
+
                 page: "materiel-d-entrainement.html",
+
                 keywords: "Ceinture de Natation GM"
+
             },
 
             {
+
                 name: "Planche De Piscine",
+
                 category: "natation",
+
                 page: "materiel-d-entrainement.html",
+
                 keywords: "Planche De Piscine"
+
             },
 
             {
+
                 name: "Lunettes Speedo",
+
                 category: "natation",
+
                 page: "lunettes.html",
+
                 keywords: "Lunettes Speedo"
+
             },
 
             {
+
                 name: "Plaquettes",
+
                 category: "natation",
+
                 page: "materiel-d-entrainement.html",
+
                 keywords: "Plaquettes"
+
             },
 
             {
+
                 name: "Bandages de boxe 3M",
+
                 category: "Sport Combat",
+
                 page: "bandages-boxe.html",
+
                 keywords: "bandages 3m"
+
             },
 
             {
+
                 name: "Protège Tibia Pro",
+
                 category: "Sport Combat",
+
                 page: "protege-tibias.html",
+
                 keywords: "Protège Tibia Pro"
+
             },
 
             {
+
                 name: "Protège Tibia tissu",
+
                 category: "Sport Combat",
+
                 page: "protege-tibias.html",
+
                 keywords: "Protège Tissu"
+
             },
 
             {
+
                 name: "Protege Dents Venum",
+
                 category: "Sport Combat",
+
                 page: "les accessoires.html",
+
                 keywords: "Protege Dents Venum"
+
             },
 
             {
+
                 name: "Ballon Sarson",
+
                 category: "Football",
+
                 page: "ballon.html",
+
                 keywords: "ballon sarson football"
+
             },
 
             {
+
                 name: "Ballon Select",
+
                 category: "Football",
+
                 page: "ballon.html",
+
                 keywords: "ballon select football"
+
             },
 
             {
+
                 name: "Ballon Hummel",
+
                 category: "Football",
+
                 page: "ballon.html",
+
                 keywords: "Ballon Hummel Football"
+
             },
 
             {
+
                 name: "Ballon Champions",
+
                 category: "Football",
+
                 page: "ballon.html",
+
                 keywords: "Ballon Champions"
+
             },
 
             {
+
                 name: "BALLON Premier League",
+
                 category: "Football",
+
                 page: "ballon.html",
+
                 keywords: "BALLON Premier League"
+
             },
 
             {
+
                 name: "BALLON Train",
+
                 category: "Football",
+
                 page: "ballon.html",
+
                 keywords: "BALLON Train"
+
             },
 
             {
+
                 name: "BALLON Vivastar",
+
                 category: "Football",
+
                 page: "ballon.html",
+
                 keywords: "BALLON Vivastar"
+
             },
 
             {
+
                 name: "Brassard Capitaine",
+
                 category: "Football",
+
                 page: "accessoires.html",
+
                 keywords: "Brassard Capitaine"
+
             },
 
             {
+
                 name: "Basketball Zuco",
+
                 category: "materiel sportif divers",
+
                 page: "materiel-sportif-divers.html",
+
                 keywords: "basketball zuco"
+
             },
 
             {
+
                 name: "Ensemble Enfants",
+
                 category: "materiel sportif divers",
+
                 page: "materiel-sportif-divers.html",
+
                 keywords: "Ensemble Enfants"
+
             },
 
             {
+
                 name: "Casquette Simple",
+
                 category: "materiel sportif divers",
+
                 page: "materiel-sportif-divers.html",
+
                 keywords: "Casquette Simple"
+
             },
 
             {
+
                 name: "Medialle",
+
                 category: "materiel sportif divers",
+
                 page: "materiel-sportif-divers.html",
+
                 keywords: "Medialle"
+
             },
 
             {
+
                 name: "Volleyball Mikasa",
+
                 category: "materiel sportif divers",
+
                 page: "materiel-sportif-divers.html",
+
                 keywords: "Volleyball Mikasa"
+
             },
 
             {
+
                 name: "Football",
+
                 category: "Football",
+
                 page: "football.html",
+
                 keywords: "football ballon"
+
             },
 
             {
+
                 name: "Fitness",
+
                 category: "Fitness",
+
                 page: "fitness.html",
+
                 keywords: "fitness musculation"
+
             },
 
             {
+
                 name: "Natation",
+
                 category: "Natation",
+
                 page: "natation.html",
+
                 keywords: "natation piscine"
+
             },
 
             {
+
                 name: "Sport Combat",
+
                 category: "Sport Combat",
+
                 page: "sport-combat.html",
+
                 keywords: "sport combat boxe"
+
             },
 
             {
+
                 name: "Les Gants",
+
                 category: "Sport Combat",
+
                 page: "gants-boxe.html",
+
                 keywords: "les gants gants gant gants de boxe gant de boxe boxe boxing sport combat"
+
             },
 
             {
+
                 name: "Ballon Rugby",
+
                 category: "Matériel Sportif Divers",
+
                 page: "materiel-sportif-divers.html",
+
                 keywords: "ballon rugby rugby ballon"
+
             }
 
         ];
-
 
         searchInput.addEventListener("input", function () {
 
@@ -720,24 +1241,33 @@
             searchResults.innerHTML = "";
 
             if (search === "") {
+
                 searchResults.style.display = "none";
+
                 return;
+
             }
 
-
             const results = products.filter(product =>
-                product.name.toLowerCase().includes(search) ||
-                (product.category || "").toLowerCase().includes(search) ||
-                (product.keywords || "").toLowerCase().includes(search)
-            );
 
+                product.name.toLowerCase().includes(search) ||
+
+                (product.category || "").toLowerCase().includes(search) ||
+
+                (product.keywords || "").toLowerCase().includes(search)
+
+            );
 
             if (results.length === 0) {
 
                 searchResults.innerHTML = `
+
                     <div class="search-result">
+
                         Aucun produit trouvé.
+
                     </div>
+
                 `;
 
             } else {
@@ -745,31 +1275,139 @@
                 results.forEach(product => {
 
                     searchResults.innerHTML += `
+
                         <a
+
                             href="${product.page}"
+
                             class="search-result"
+
                         >
+
                             <div class="result-name">
+
                                 ${product.name}
+
                             </div>
 
                             <div class="result-category">
+
                                 ${product.category}
+
                             </div>
+
                         </a>
+
                     `;
 
                 });
 
             }
 
-
             searchResults.style.display = "block";
 
         });
 
     </script>
-<script data-goatcounter="https://winsportdz.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+
+    <!-- GOATCOUNTER TRACKING -->
+
+    <script
+
+        data-goatcounter="https://winsportdz.goatcounter.com/count"
+
+        async
+
+        src="//gc.zgo.at/count.js">
+
+    </script>
+
+    <!-- GOATCOUNTER VISITOR STATISTICS -->
+
+    <script>
+
+        (function loadStatistics() {
+
+            const todayElement =
+
+                document.getElementById("today-visits");
+
+            const totalElement =
+
+                document.getElementById("total-visits");
+
+            let attempts = 0;
+
+            function waitForGoatCounter() {
+
+                if (
+
+                    window.goatcounter &&
+
+                    typeof window.goatcounter.visit_count === "function"
+
+                ) {
+
+                    const now = new Date();
+
+                    const today =
+
+                        now.getFullYear() + "-" +
+
+                        String(now.getMonth() + 1).padStart(2, "0") + "-" +
+
+                        String(now.getDate()).padStart(2, "0");
+
+                    // TOTAL VISITS
+
+                    window.goatcounter.visit_count({
+
+                        append: "#total-visits",
+
+                        path: "TOTAL",
+
+                        no_branding: true
+
+                    });
+
+                    // TODAY VISITS
+
+                    window.goatcounter.visit_count({
+
+                        append: "#today-visits",
+
+                        path: "TOTAL",
+
+                        start: today,
+
+                        end: today,
+
+                        no_branding: true
+
+                    });
+
+                } else if (attempts < 100) {
+
+                    attempts++;
+
+                    setTimeout(waitForGoatCounter, 200);
+
+                } else {
+
+                    todayElement.textContent = "—";
+
+                    totalElement.textContent = "—";
+
+                }
+
+            }
+
+            waitForGoatCounter();
+
+        })();
+
+    </script>
+
 </body>
+
 </html>
